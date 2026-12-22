@@ -1,0 +1,41 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.sln.docstates
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+*.obj
+*.pdb
+*.ilk
+*.ipch
+ipch/
+*.tlog
+*.VC.db
+*.VC.VC.opendb
+
+# Результат запуска программы (в репозитории лежат переименованные копии в python/)
+results.csv
+
+# Python / PyCharm
+.venv/
+venv/
+__pycache__/
+*.pyc
+.idea/
+
+# LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+_minted*/
